@@ -4,6 +4,8 @@
 
 > **Public Beta Notice:** Fairybread is **100% free during Public Beta**. At v1.0, it will transition to a very affordable license fee (to be decided), while always remaining zero-subscription with zero API token markup.
 
+![Fairybread Multi-AI Desktop Workspace](https://fairybread.me/screenshots/workspace.jpg)
+
 ---
 
 ## 📚 Wiki Contents

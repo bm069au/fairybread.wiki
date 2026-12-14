@@ -19,3 +19,10 @@ Fairybread does **not** stuff your settings or source code into every prompt. In
 - **Inspect & Change Settings Naturally:** Ask *"What image engine am I using?"* or *"Switch my default image engine to Nano Banana 3 Pro"* — the AI calls `[TOOL: inspect_settings]` or `[TOOL: set_setting {"key": "...", "value": "..."}]` behind the scenes (strictly allowlisted, zero regex tag leakage, works even in normal chat).
 - **Inspect Fairybread's Source Code (Voice & Text):** Ask *"Look at your own code and self-analyse how voice mode works"* in either Voice Mode or Normal Text Mode — the AI calls read-only source tools (`list_source_files`, `search_source_code`, `read_symbol`, `read_source_file`) on demand without needing `{}` toggled ON.
 - **Live `/` Slash-Command Autocomplete:** Type `/` in the composer to open a filterable command popup (`Up/Down/Enter/Tab/Esc`), or browse all commands under **Help → Slash Commands & Voice Commands…**.
+
+---
+
+## 4. 18+ Built-In Color Themes & Custom JSON Skins
+Switch themes anytime under **View → Theme** (including Deep Ocean Abyss, Velvet Rose, Catppuccin Mocha, Nord Frost, Tokyo Night, Synthwave '84, and custom `.json` skins):
+
+![Fairybread 18+ Built-In Color Themes](https://fairybread.me/screenshots/themes-menu.jpg)

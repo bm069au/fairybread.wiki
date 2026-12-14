@@ -29,6 +29,9 @@ Open **Settings & AIs → Voice Mode → Voice Filters & Commands** to customize
 ---
 
 ## 4. 10 TTS Engines & 3D Voice Avatar Stage
+
+![Fairybread Live Voice Mode and 3D Voice Avatar Stage](https://fairybread.me/screenshots/voice-avatar.jpg)
+
 - **10 TTS Engines:** OpenAI Neural (streaming PCM), Deepgram Flux / Aura-2, Cartesia Sonic, ElevenLabs, **Google Gemini Neural (2-sentence pipelined streaming)**, Groq Orpheus, Mistral Voxtral, DeepSeek Neural, OpenRouter Audio, and free offline Windows SAPI 5.
 - **3D Voice Avatar Stage:** Clean 2-pill top header — **Left pill** shows your single active AI model (`🧠 OpenAI · GPT-6.3 Astra ▾`), **Right pill** shows your clearly labelled **Speech Engine (`🔊 Speech: Gemini ▾`)**, plus ⚙️ Settings and 📌 Always-on-Top Pin.
 - **Screenshots in Voice Mode:** Paste (`Ctrl+V`) or drop screenshots right into chat while Voice Mode is active — Fairybread routes them seamlessly through your Vision AI without kicking you out of Voice Mode.

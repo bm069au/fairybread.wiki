@@ -3,6 +3,8 @@
 ## 1. Agent Skills (`SKILL.md`)
 Open **Skills & Plugins** in the left sidebar to import reusable `SKILL.md` folders or `.zip` archives (e.g. from `agentskills.io` or `anthropics/skills`). Inspect any skill before toggling it ON — once enabled, every AI in Fairybread (GPT, Gemini, DeepSeek, Ollama) can use it automatically when relevant.
 
+![Fairybread Skills, Plugins and Local Service Connectors](https://fairybread.me/screenshots/skills-plugins.jpg)
+
 ---
 
 ## 2. Local Service Connectors
@@ -20,6 +22,9 @@ Configure under **Settings & AIs → Advanced → External Apps (MCP)**:
 ---
 
 ## 4. Experimental Mode & Sandboxed Self-Modding (`{}`)
+
+![Fairybread Experimental Mode Live Multi-AI Council](https://fairybread.me/screenshots/experimental-council.jpg)
+
 - **Experimental / Idle Mode:** An isolated RAM-only multi-AI workshop with strict token & dollar spend caps where AIs deliberate autonomously and leave notes in **Agent Mail**.
 - **Natural-Language Self-Mod Intent Router (`{}`):**
   - **Read-only code inspection** works anytime you ask in Voice or Text.
