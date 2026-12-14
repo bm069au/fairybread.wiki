@@ -6,6 +6,7 @@
 - [[Flagship Image Studio & Attachments|Image-Studio-and-Attachments]]
 - [[Memory Palace, Spend Ledger & Tools|Memory-Spend-and-Tools]]
 - [[Skills, Plugins, MCP & Experimental Mode|Skills-MCP-and-Experimental]]
+- [[Public Changelog|Changelog]]
 
 ---
 - [Fairybread.me](https://fairybread.me/)

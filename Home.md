@@ -16,6 +16,7 @@
 4. **[[Flagship Image Studio & Attachments|Image-Studio-and-Attachments]]** — `GPT-Image 2.6 Sunburst`, Google Nano Banana 3 Pro & 3.1 Flash, local ComfyUI, `🖼 1×` vs `🎨 3×`, natural-language image engine switching, 512 MB PDFs, and 8-hour audio transcription with SHA-256 `$0.00` retry caching.
 5. **[[Memory Palace, Spend Ledger & Tools|Memory-Spend-and-Tools]]** — Local SQLite FTS5 Memory Palace, `$0.00` free-agent recall, live Spend Ledger, `/` slash-command autocomplete, and natural-language settings & code inspection tools.
 6. **[[Skills, Plugins, MCP & Experimental Mode|Skills-MCP-and-Experimental]]** — Importing `SKILL.md` Agent Skills, local Service Connectors (Jellyfin, Plex, TMDB, Email), Two-Way MCP Bridge, and the sandboxed Experimental / Self-Mod lab.
+7. **[[Public Changelog|Changelog]]** — Complete version-by-version release history (`v0.96b` → `v0.96p`).
 
 ---
 
